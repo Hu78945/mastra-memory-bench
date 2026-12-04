@@ -1,0 +1,8 @@
+node_modules/
+data/
+runs/
+*.db
+*.db-*
+.env
+local_cache/
+.cache/

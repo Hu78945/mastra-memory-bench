@@ -1,0 +1,842 @@
+[
+ {
+  "question_id": "u1",
+  "question_type": "single-session-user",
+  "question": "What degree did I graduate with?",
+  "answer": "Business Administration",
+  "question_date": "2023/05/30 (Tue) 23:40",
+  "haystack_dates": [
+   "2023/05/10 (Sat) 00:10",
+   "2023/05/11 (Sat) 01:11",
+   "2023/05/12 (Sat) 02:12",
+   "2023/05/13 (Sat) 03:13",
+   "2023/05/14 (Sat) 04:14",
+   "2023/05/15 (Sat) 05:15",
+   "2023/05/16 (Sat) 06:10",
+   "2023/05/17 (Sat) 07:11",
+   "2023/05/18 (Sat) 08:12",
+   "2023/05/19 (Sat) 09:13"
+  ],
+  "haystack_session_ids": [
+   "s_u1_0",
+   "s_u1_1",
+   "s_u1_2",
+   "answer_u1_3",
+   "s_u1_4",
+   "s_u1_5",
+   "s_u1_6",
+   "s_u1_7",
+   "s_u1_8",
+   "s_u1_9"
+  ],
+  "haystack_sessions": [
+   [
+    {
+     "role": "user",
+     "content": "session 0 user turn about topic 0"
+    },
+    {
+     "role": "assistant",
+     "content": "session 0 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 1 user turn about topic 1"
+    },
+    {
+     "role": "assistant",
+     "content": "session 1 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 2 user turn about topic 2"
+    },
+    {
+     "role": "assistant",
+     "content": "session 2 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 3 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 4 user turn about topic 4"
+    },
+    {
+     "role": "assistant",
+     "content": "session 4 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 5 user turn about topic 5"
+    },
+    {
+     "role": "assistant",
+     "content": "session 5 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 6 user turn about topic 6"
+    },
+    {
+     "role": "assistant",
+     "content": "session 6 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 7 user turn about topic 7"
+    },
+    {
+     "role": "assistant",
+     "content": "session 7 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 8 user turn about topic 8"
+    },
+    {
+     "role": "assistant",
+     "content": "session 8 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 9 user turn about topic 9"
+    },
+    {
+     "role": "assistant",
+     "content": "session 9 assistant reply"
+    }
+   ]
+  ],
+  "answer_session_ids": [
+   "answer_u1_3"
+  ]
+ },
+ {
+  "question_id": "u2",
+  "question_type": "single-session-user",
+  "question": "What degree did I graduate with?",
+  "answer": "Business Administration",
+  "question_date": "2023/05/30 (Tue) 23:40",
+  "haystack_dates": [
+   "2023/05/10 (Sat) 00:10",
+   "2023/05/11 (Sat) 01:11",
+   "2023/05/12 (Sat) 02:12",
+   "2023/05/13 (Sat) 03:13",
+   "2023/05/14 (Sat) 04:14",
+   "2023/05/15 (Sat) 05:15",
+   "2023/05/16 (Sat) 06:10",
+   "2023/05/17 (Sat) 07:11",
+   "2023/05/18 (Sat) 08:12",
+   "2023/05/19 (Sat) 09:13"
+  ],
+  "haystack_session_ids": [
+   "s_u2_0",
+   "s_u2_1",
+   "s_u2_2",
+   "s_u2_3",
+   "s_u2_4",
+   "s_u2_5",
+   "s_u2_6",
+   "answer_u2_7",
+   "s_u2_8",
+   "s_u2_9"
+  ],
+  "haystack_sessions": [
+   [
+    {
+     "role": "user",
+     "content": "session 0 user turn about topic 0"
+    },
+    {
+     "role": "assistant",
+     "content": "session 0 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 1 user turn about topic 1"
+    },
+    {
+     "role": "assistant",
+     "content": "session 1 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 2 user turn about topic 2"
+    },
+    {
+     "role": "assistant",
+     "content": "session 2 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 3 user turn about topic 3"
+    },
+    {
+     "role": "assistant",
+     "content": "session 3 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 4 user turn about topic 4"
+    },
+    {
+     "role": "assistant",
+     "content": "session 4 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 5 user turn about topic 5"
+    },
+    {
+     "role": "assistant",
+     "content": "session 5 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 6 user turn about topic 6"
+    },
+    {
+     "role": "assistant",
+     "content": "session 6 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 7 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 8 user turn about topic 8"
+    },
+    {
+     "role": "assistant",
+     "content": "session 8 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 9 user turn about topic 9"
+    },
+    {
+     "role": "assistant",
+     "content": "session 9 assistant reply"
+    }
+   ]
+  ],
+  "answer_session_ids": [
+   "answer_u2_7"
+  ]
+ },
+ {
+  "question_id": "u3_abs",
+  "question_type": "single-session-user",
+  "question": "What degree did I graduate with?",
+  "answer": "Business Administration",
+  "question_date": "2023/05/30 (Tue) 23:40",
+  "haystack_dates": [
+   "2023/05/10 (Sat) 00:10",
+   "2023/05/11 (Sat) 01:11",
+   "2023/05/12 (Sat) 02:12",
+   "2023/05/13 (Sat) 03:13",
+   "2023/05/14 (Sat) 04:14",
+   "2023/05/15 (Sat) 05:15",
+   "2023/05/16 (Sat) 06:10",
+   "2023/05/17 (Sat) 07:11",
+   "2023/05/18 (Sat) 08:12",
+   "2023/05/19 (Sat) 09:13"
+  ],
+  "haystack_session_ids": [
+   "s_u3_abs_0",
+   "answer_u3_abs_1",
+   "s_u3_abs_2",
+   "s_u3_abs_3",
+   "s_u3_abs_4",
+   "s_u3_abs_5",
+   "s_u3_abs_6",
+   "s_u3_abs_7",
+   "s_u3_abs_8",
+   "s_u3_abs_9"
+  ],
+  "haystack_sessions": [
+   [
+    {
+     "role": "user",
+     "content": "session 0 user turn about topic 0"
+    },
+    {
+     "role": "assistant",
+     "content": "session 0 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 1 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 2 user turn about topic 2"
+    },
+    {
+     "role": "assistant",
+     "content": "session 2 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 3 user turn about topic 3"
+    },
+    {
+     "role": "assistant",
+     "content": "session 3 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 4 user turn about topic 4"
+    },
+    {
+     "role": "assistant",
+     "content": "session 4 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 5 user turn about topic 5"
+    },
+    {
+     "role": "assistant",
+     "content": "session 5 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 6 user turn about topic 6"
+    },
+    {
+     "role": "assistant",
+     "content": "session 6 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 7 user turn about topic 7"
+    },
+    {
+     "role": "assistant",
+     "content": "session 7 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 8 user turn about topic 8"
+    },
+    {
+     "role": "assistant",
+     "content": "session 8 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 9 user turn about topic 9"
+    },
+    {
+     "role": "assistant",
+     "content": "session 9 assistant reply"
+    }
+   ]
+  ],
+  "answer_session_ids": [
+   "answer_u3_abs_1"
+  ]
+ },
+ {
+  "question_id": "m1",
+  "question_type": "multi-session",
+  "question": "What degree did I graduate with?",
+  "answer": "Business Administration",
+  "question_date": "2023/05/30 (Tue) 23:40",
+  "haystack_dates": [
+   "2023/05/10 (Sat) 00:10",
+   "2023/05/11 (Sat) 01:11",
+   "2023/05/12 (Sat) 02:12",
+   "2023/05/13 (Sat) 03:13",
+   "2023/05/14 (Sat) 04:14",
+   "2023/05/15 (Sat) 05:15",
+   "2023/05/16 (Sat) 06:10",
+   "2023/05/17 (Sat) 07:11",
+   "2023/05/18 (Sat) 08:12",
+   "2023/05/19 (Sat) 09:13"
+  ],
+  "haystack_session_ids": [
+   "s_m1_0",
+   "answer_m1_1",
+   "s_m1_2",
+   "s_m1_3",
+   "answer_m1_4",
+   "s_m1_5",
+   "s_m1_6",
+   "s_m1_7",
+   "answer_m1_8",
+   "s_m1_9"
+  ],
+  "haystack_sessions": [
+   [
+    {
+     "role": "user",
+     "content": "session 0 user turn about topic 0"
+    },
+    {
+     "role": "assistant",
+     "content": "session 0 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 1 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 2 user turn about topic 2"
+    },
+    {
+     "role": "assistant",
+     "content": "session 2 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 3 user turn about topic 3"
+    },
+    {
+     "role": "assistant",
+     "content": "session 3 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 4 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 5 user turn about topic 5"
+    },
+    {
+     "role": "assistant",
+     "content": "session 5 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 6 user turn about topic 6"
+    },
+    {
+     "role": "assistant",
+     "content": "session 6 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 7 user turn about topic 7"
+    },
+    {
+     "role": "assistant",
+     "content": "session 7 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 8 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 9 user turn about topic 9"
+    },
+    {
+     "role": "assistant",
+     "content": "session 9 assistant reply"
+    }
+   ]
+  ],
+  "answer_session_ids": [
+   "answer_m1_1",
+   "answer_m1_4",
+   "answer_m1_8"
+  ]
+ },
+ {
+  "question_id": "m2",
+  "question_type": "multi-session",
+  "question": "What degree did I graduate with?",
+  "answer": "Business Administration",
+  "question_date": "2023/05/30 (Tue) 23:40",
+  "haystack_dates": [
+   "2023/05/10 (Sat) 00:10",
+   "2023/05/11 (Sat) 01:11",
+   "2023/05/12 (Sat) 02:12",
+   "2023/05/13 (Sat) 03:13",
+   "2023/05/14 (Sat) 04:14",
+   "2023/05/15 (Sat) 05:15",
+   "2023/05/16 (Sat) 06:10",
+   "2023/05/17 (Sat) 07:11",
+   "2023/05/18 (Sat) 08:12",
+   "2023/05/19 (Sat) 09:13"
+  ],
+  "haystack_session_ids": [
+   "answer_m2_0",
+   "s_m2_1",
+   "answer_m2_2",
+   "answer_m2_3",
+   "s_m2_4",
+   "answer_m2_5",
+   "answer_m2_6",
+   "s_m2_7",
+   "answer_m2_8",
+   "answer_m2_9"
+  ],
+  "haystack_sessions": [
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 0 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 1 user turn about topic 1"
+    },
+    {
+     "role": "assistant",
+     "content": "session 1 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 2 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 3 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 4 user turn about topic 4"
+    },
+    {
+     "role": "assistant",
+     "content": "session 4 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 5 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 6 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 7 user turn about topic 7"
+    },
+    {
+     "role": "assistant",
+     "content": "session 7 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 8 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 9 assistant reply"
+    }
+   ]
+  ],
+  "answer_session_ids": [
+   "answer_m2_0",
+   "answer_m2_2",
+   "answer_m2_5",
+   "answer_m2_6",
+   "answer_m2_8",
+   "answer_m2_9",
+   "answer_m2_3"
+  ]
+ },
+ {
+  "question_id": "t1",
+  "question_type": "temporal-reasoning",
+  "question": "What degree did I graduate with?",
+  "answer": "Business Administration",
+  "question_date": "2023/05/30 (Tue) 23:40",
+  "haystack_dates": [
+   "2023/05/10 (Sat) 00:10",
+   "2023/05/11 (Sat) 01:11",
+   "2023/05/12 (Sat) 02:12",
+   "2023/05/13 (Sat) 03:13",
+   "2023/05/14 (Sat) 04:14",
+   "2023/05/15 (Sat) 05:15",
+   "2023/05/16 (Sat) 06:10",
+   "2023/05/17 (Sat) 07:11",
+   "2023/05/18 (Sat) 08:12",
+   "2023/05/19 (Sat) 09:13"
+  ],
+  "haystack_session_ids": [
+   "s_t1_0",
+   "s_t1_1",
+   "answer_t1_2",
+   "s_t1_3",
+   "s_t1_4",
+   "s_t1_5",
+   "answer_t1_6",
+   "s_t1_7",
+   "s_t1_8",
+   "s_t1_9"
+  ],
+  "haystack_sessions": [
+   [
+    {
+     "role": "user",
+     "content": "session 0 user turn about topic 0"
+    },
+    {
+     "role": "assistant",
+     "content": "session 0 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 1 user turn about topic 1"
+    },
+    {
+     "role": "assistant",
+     "content": "session 1 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 2 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 3 user turn about topic 3"
+    },
+    {
+     "role": "assistant",
+     "content": "session 3 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 4 user turn about topic 4"
+    },
+    {
+     "role": "assistant",
+     "content": "session 4 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 5 user turn about topic 5"
+    },
+    {
+     "role": "assistant",
+     "content": "session 5 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "I graduated with a degree in Business Administration.",
+     "has_answer": true
+    },
+    {
+     "role": "assistant",
+     "content": "session 6 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 7 user turn about topic 7"
+    },
+    {
+     "role": "assistant",
+     "content": "session 7 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 8 user turn about topic 8"
+    },
+    {
+     "role": "assistant",
+     "content": "session 8 assistant reply"
+    }
+   ],
+   [
+    {
+     "role": "user",
+     "content": "session 9 user turn about topic 9"
+    },
+    {
+     "role": "assistant",
+     "content": "session 9 assistant reply"
+    }
+   ]
+  ],
+  "answer_session_ids": [
+   "answer_t1_2",
+   "answer_t1_6"
+  ]
+ }
+]
